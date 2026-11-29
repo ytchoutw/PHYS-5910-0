@@ -20,7 +20,7 @@ The schedule may be adjusted slightly to match the pace of the class. All sessio
 | 9 Nov | S8 | **Sequence models and time series** | [:material-file-pdf-box: Slides](https://drive.google.com/file/d/12JKkOtv2ZckRofgIPMzvIcd-y9zuBu1J/view?usp=sharing) | [:simple-googlecolab: Notebook](https://colab.research.google.com/drive/1zW-OTVp7NhLHehgZc1H53XcRzOGflyAW?usp=sharing) | [:material-presentation: Slides](https://docs.google.com/presentation/d/1G4MtqoAmAgVuxJ8QjYb1Wo2c8AG0Z4eNOAEUVoYKnvk/edit?usp=sharing) |
 | 16 Nov | S9 | **Attention and transformers** | [:material-file-pdf-box: Slides](https://drive.google.com/file/d/1d0KYYYwse6fNlOlNY4s9hzDAlJWGnZOA/view?usp=drive_link) | [:simple-googlecolab: Notebook](https://colab.research.google.com/drive/1gNgkACPVSANRruEZDQyniadHeHm7nYUx?usp=sharing) | n/a |
 | 23 Nov | S10 | **More transformers** | [:material-file-pdf-box: Slides](https://drive.google.com/file/d/15o2WMRuusifpSShRt26Ki5IDvlZVLCSI/view?usp=drive_link) | [:simple-googlecolab: Notebook](https://colab.research.google.com/drive/1B44jjYe9Z2dH2IihbbG9sqEF4w7YDu7y?usp=sharing) | [:material-server-network: NSTC Core](https://nstccore.twgrid.org/getstarted/) |
-| 30 Nov | S11 | **Autoencoders and variational autoencoders** | | | |
+| 30 Nov | S11 | **Autoencoders and variational autoencoders** | [:material-file-pdf-box: Slides](https://drive.google.com/file/d/1V4Vm4YqagIEwmUTGYxwrf-oOi-kSfB4H/view?usp=drive_link) | [:simple-googlecolab: Notebook](https://colab.research.google.com/drive/14g7xYDMDkKEU04m_ovMvTUUv6q0zVHFj?usp=sharing) | n/a |
 | 7 Dec | S12 | **GANs, diffusion** | | | |
 | 14 Dec | S13 | **Final presentations** | n/a | n/a | n/a |
 | 21 Dec | Exam slot | **No class** | n/a | n/a | n/a |
