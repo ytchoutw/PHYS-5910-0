@@ -22,7 +22,7 @@ The schedule may be adjusted slightly to match the pace of the class. All sessio
 | 23 Nov | S10 | **More transformers** | [:material-file-pdf-box: Slides](https://drive.google.com/file/d/15o2WMRuusifpSShRt26Ki5IDvlZVLCSI/view?usp=drive_link) | [:simple-googlecolab: Notebook](https://colab.research.google.com/drive/1B44jjYe9Z2dH2IihbbG9sqEF4w7YDu7y?usp=sharing) | [:material-server-network: NSTC Core](https://nstccore.twgrid.org/getstarted/) |
 | 30 Nov | S11 | **Autoencoders and variational autoencoders** | [:material-file-pdf-box: Slides](https://drive.google.com/file/d/1V4Vm4YqagIEwmUTGYxwrf-oOi-kSfB4H/view?usp=drive_link) | [:simple-googlecolab: Notebook](https://colab.research.google.com/drive/14g7xYDMDkKEU04m_ovMvTUUv6q0zVHFj?usp=sharing) | n/a |
 | 7 Dec | S12 | **GANs, diffusion** | [:material-file-pdf-box: Slides](https://drive.google.com/file/d/1el2f439xkeZ4xdoZ-bIt_-8r2fVJyAQU/view?usp=sharing) | [:simple-googlecolab: Notebook](https://colab.research.google.com/drive/1iXZQcxL6uuOwJWVnSvhtTUl7M9WwWSfN?usp=sharing) | n/a |
-| 14 Dec | S13 | **Final presentations** | n/a | n/a | n/a |
+| 14 Dec | S13 | **Final presentations** | [:material-file-excel-box: Schedule](https://docs.google.com/spreadsheets/d/17JqSO8oooeUbZMOK9WHuluj8UBT5Nxem/edit?usp=sharing) | n/a | n/a |
 | 21 Dec | Exam slot | **No class** | n/a | n/a | n/a |
 
 </div>
